@@ -1,0 +1,95 @@
+{
+  "rules": [
+    {
+      "id": "grammar-001",
+      "pattern": "Subject + Object + Verb",
+      "description": "Urdu follows SOV (Subject-Object-Verb) word order, unlike English which follows SVO order.",
+      "examples": [
+        "میں کتاب پڑھتا ہوں (I book read) = I read the book",
+        "وہ کھانا کھاتا ہے (He food eats) = He eats food"
+      ],
+      "category": "syntax",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "grammar-002",
+      "pattern": "Gender Agreement",
+      "description": "Verbs and adjectives must agree in gender with the subject. Masculine forms typically end with 'ا' and feminine with 'ی'.",
+      "examples": [
+        "لڑکا جاتا ہے (The boy goes) - masculine",
+        "لڑکی جاتی ہے (The girl goes) - feminine"
+      ],
+      "category": "agreement",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "grammar-003",
+      "pattern": "Postpositions instead of Prepositions",
+      "description": "Urdu uses postpositions (after the noun) rather than prepositions (before the noun).",
+      "examples": [
+        "گھر میں (house in) = in the house",
+        "میز پر (table on) = on the table"
+      ],
+      "category": "syntax",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "grammar-004",
+      "pattern": "Ergative Case (-ne)",
+      "description": "With transitive verbs in perfect tenses, the subject takes the ergative case marked by 'ne'.",
+      "examples": [
+        "اس نے کھانا کھایا (He food ate) = He ate food",
+        "میں نے کتاب پڑھی (I book read-fem) = I read the book"
+      ],
+      "category": "case",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "grammar-005",
+      "pattern": "Present Tense (Simple)",
+      "description": "Formed with verb stem + 'ta/te/ti' + 'hai/hain' based on gender and number.",
+      "examples": [
+        "میں جاتا ہوں (I go) - masculine singular",
+        "تم جاتے ہو (You go) - masculine plural/respectful",
+        "وہ جاتی ہے (She goes) - feminine"
+      ],
+      "category": "tense",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "grammar-006",
+      "pattern": "Plural Formation",
+      "description": "Plural forms are created by adding suffixes like '-وں', '-یں' depending on the noun ending.",
+      "examples": [
+        "لڑکا → لڑکے (boy → boys)",
+        "لڑکی → لڑکیاں (girl → girls)",
+        "کتاب → کتابیں (book → books)"
+      ],
+      "category": "morphology",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "grammar-007",
+      "pattern": "Honorific Plural",
+      "description": "To show respect, singular persons are referred to with plural verb forms.",
+      "examples": [
+        "آپ کہاں جاتے ہیں؟ (Where are you going?) - respectful",
+        "وہ آتے ہیں (He comes - respectful)"
+      ],
+      "category": "syntax",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "grammar-008",
+      "pattern": "Compound Verbs",
+      "description": "Urdu frequently uses compound verbs with a main verb + light verb to add nuance.",
+      "examples": [
+        "بول دینا (to speak + give) = to speak out",
+        "دیکھ لینا (to see + take) = to have a look",
+        "بٹھا دینا (to sit + give) = to seat someone"
+      ],
+      "category": "morphology",
+      "difficulty": "advanced"
+    }
+  ]
+}

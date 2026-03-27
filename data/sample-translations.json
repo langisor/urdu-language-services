@@ -1,0 +1,84 @@
+{
+  "translations": [
+    {
+      "id": "trans-001",
+      "sourceText": "Hello, how are you?",
+      "sourceLanguage": "en",
+      "targetLanguage": "ur",
+      "translatedText": "السلام علیکم، آپ کیسے ہیں؟",
+      "context": "greeting"
+    },
+    {
+      "id": "trans-002",
+      "sourceText": "السلام علیکم، آپ کیسے ہیں؟",
+      "sourceLanguage": "ur",
+      "targetLanguage": "en",
+      "translatedText": "Peace be upon you, how are you?",
+      "context": "greeting"
+    },
+    {
+      "id": "trans-003",
+      "sourceText": "I love reading books",
+      "sourceLanguage": "en",
+      "targetLanguage": "ur",
+      "translatedText": "مجھے کتابیں پڑھنا پسند ہے",
+      "context": "statement"
+    },
+    {
+      "id": "trans-004",
+      "sourceText": "مجھے کتابیں پڑھنا پسند ہے",
+      "sourceLanguage": "ur",
+      "targetLanguage": "en",
+      "translatedText": "I like reading books",
+      "context": "statement"
+    },
+    {
+      "id": "trans-005",
+      "sourceText": "What is your name?",
+      "sourceLanguage": "en",
+      "targetLanguage": "ur",
+      "translatedText": "آپ کا نام کیا ہے؟",
+      "context": "question"
+    },
+    {
+      "id": "trans-006",
+      "sourceText": "آپ کا نام کیا ہے؟",
+      "sourceLanguage": "ur",
+      "targetLanguage": "en",
+      "translatedText": "What is your name?",
+      "context": "question"
+    },
+    {
+      "id": "trans-007",
+      "sourceText": "Thank you very much for your help",
+      "sourceLanguage": "en",
+      "targetLanguage": "ur",
+      "translatedText": "آپ کی مدد کے لیے بہت شکریہ",
+      "context": "gratitude"
+    },
+    {
+      "id": "trans-008",
+      "sourceText": "Peace be upon you",
+      "sourceLanguage": "en",
+      "targetLanguage": "ar",
+      "translatedText": "السلام عليكم",
+      "context": "greeting"
+    },
+    {
+      "id": "trans-009",
+      "sourceText": "السلام عليكم",
+      "sourceLanguage": "ar",
+      "targetLanguage": "ur",
+      "translatedText": "السلام علیکم",
+      "context": "greeting"
+    },
+    {
+      "id": "trans-010",
+      "sourceText": "The weather is very nice today",
+      "sourceLanguage": "en",
+      "targetLanguage": "ur",
+      "translatedText": "آج موسم بہت اچھا ہے",
+      "context": "statement"
+    }
+  ]
+}

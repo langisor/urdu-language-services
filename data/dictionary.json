@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "id": "word-001",
+      "word": "سلام",
+      "transliteration": "salaam",
+      "definitions": [
+        { "language": "en", "meaning": "peace; greeting/hello" },
+        { "language": "ar", "meaning": "سلام (peace)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "السلام علیکم", "transliteration": "as-salaam alaykum", "translation": "Peace be upon you (greeting)" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["greeting", "common", "islamic"]
+    },
+    {
+      "id": "word-002",
+      "word": "شکریہ",
+      "transliteration": "shukriya",
+      "definitions": [
+        { "language": "en", "meaning": "thank you; gratitude" },
+        { "language": "ar", "meaning": "شكرا (thank you)" }
+      ],
+      "partOfSpeech": "expression",
+      "examples": [
+        { "urdu": "بہت شکریہ", "transliteration": "bohat shukriya", "translation": "Thank you very much" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["gratitude", "common", "polite"]
+    },
+    {
+      "id": "word-003",
+      "word": "پانی",
+      "transliteration": "paani",
+      "definitions": [
+        { "language": "en", "meaning": "water" },
+        { "language": "ar", "meaning": "ماء (water)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "مجھے پانی چاہیے", "transliteration": "mujhe paani chahiye", "translation": "I need water" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["nature", "essential", "common"]
+    },
+    {
+      "id": "word-004",
+      "word": "دوست",
+      "transliteration": "dost",
+      "definitions": [
+        { "language": "en", "meaning": "friend" },
+        { "language": "ar", "meaning": "صديق (friend)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "وہ میرا اچھا دوست ہے", "transliteration": "woh mera acha dost hai", "translation": "He is my good friend" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["relationship", "social", "common"]
+    },
+    {
+      "id": "word-005",
+      "word": "گھر",
+      "transliteration": "ghar",
+      "definitions": [
+        { "language": "en", "meaning": "home; house" },
+        { "language": "ar", "meaning": "بيت (house)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "میرا گھر بڑا ہے", "transliteration": "mera ghar bara hai", "translation": "My house is big" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["house", "place", "common"]
+    },
+    {
+      "id": "word-006",
+      "word": "خوش",
+      "transliteration": "khush",
+      "definitions": [
+        { "language": "en", "meaning": "happy; pleased" },
+        { "language": "ar", "meaning": "سعيد (happy)" }
+      ],
+      "partOfSpeech": "adjective",
+      "examples": [
+        { "urdu": "میں بہت خوش ہوں", "transliteration": "main bohat khush hoon", "translation": "I am very happy" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["emotion", "feeling", "common"]
+    },
+    {
+      "id": "word-007",
+      "word": "کتاب",
+      "transliteration": "kitaab",
+      "definitions": [
+        { "language": "en", "meaning": "book" },
+        { "language": "ar", "meaning": "كتاب (book)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "یہ ایک اچھی کتاب ہے", "transliteration": "yeh ek achi kitaab hai", "translation": "This is a good book" }
+      ],
+      "difficulty": "beginner",
+      "tags": ["education", "reading", "common"]
+    },
+    {
+      "id": "word-008",
+      "word": "وقت",
+      "transliteration": "waqt",
+      "definitions": [
+        { "language": "en", "meaning": "time" },
+        { "language": "ar", "meaning": "وقت (time)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "وقت کتنا ہوا ہے؟", "transliteration": "waqt kitna hua hai?", "translation": "What time is it?" }
+      ],
+      "difficulty": "intermediate",
+      "tags": ["abstract", "time", "common"]
+    },
+    {
+      "id": "word-009",
+      "word": "سمجھنا",
+      "transliteration": "samajhna",
+      "definitions": [
+        { "language": "en", "meaning": "to understand" },
+        { "language": "ar", "meaning": "فهم (understanding)" }
+      ],
+      "partOfSpeech": "verb",
+      "examples": [
+        { "urdu": "کیا آپ مجھے سمجھتے ہیں؟", "transliteration": "kya aap mujhe samajhte hain?", "translation": "Do you understand me?" }
+      ],
+      "difficulty": "intermediate",
+      "tags": ["verb", "cognition", "common"]
+    },
+    {
+      "id": "word-010",
+      "word": "محبت",
+      "transliteration": "mohabbat",
+      "definitions": [
+        { "language": "en", "meaning": "love; affection" },
+        { "language": "ar", "meaning": "حب (love)" }
+      ],
+      "partOfSpeech": "noun",
+      "examples": [
+        { "urdu": "محبت ایک خوبصورت احساس ہے", "transliteration": "mohabbat ek khubsurat ehsaas hai", "translation": "Love is a beautiful feeling" }
+      ],
+      "difficulty": "intermediate",
+      "tags": ["emotion", "relationship", "poetry"]
+    }
+  ]
+}
